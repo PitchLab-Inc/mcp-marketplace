@@ -8,6 +8,7 @@
     "plugins": [
         {
             "name": "pitchlab",
+            "displayName": "PitchLab",
             "source": "./plugins/pitchlab",
             "description": "Connect your PitchLab account to work with facilities, rosters and coaching programs."
         }
