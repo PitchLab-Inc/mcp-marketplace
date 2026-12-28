@@ -65,6 +65,15 @@ Start a new chat and ask:
 
 It should reply with your PitchLab name.
 
+## Add it from a file
+
+If you can't add the marketplace, download `pitchlab-<version>.zip` from the
+[latest release](https://github.com/PitchLab-Inc/mcp-marketplace/releases/latest). In
+Claude, open **Plugins**, select **Add**, then **Upload plugin**. In the ChatGPT desktop
+app, open **Plugins**, select **Add**, then **Upload plugin archive**. Then connect and
+approve as above. A plugin added from a file doesn't update itself: download the new
+file when a version is released.
+
 ## Already connected PitchLab by hand?
 
 If you added PitchLab earlier by typing in a server address, remove that connection
@@ -161,6 +170,15 @@ Installed copies only update when the version changes.
 
 Changes reach users when a pull request merges into `main`. To roll back, revert the
 merge and raise the version again.
+
+Each version also gets a [GitHub release](https://github.com/PitchLab-Inc/mcp-marketplace/releases)
+tagged with the version, such as `v0.3.0`, with the plugin attached as a zip file. Build
+the file from the repository's root, using the version in `plugin.json`:
+
+```sh
+cd plugins/pitchlab
+zip -X -q -r ../../pitchlab-0.3.0.zip .
+```
 
 ## Support and privacy
 
