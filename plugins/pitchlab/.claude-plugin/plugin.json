@@ -1,6 +1,7 @@
 {
     "name": "pitchlab",
-    "version": "0.3.0",
+    "displayName": "PitchLab",
+    "version": "0.3.1",
     "description": "Connect your PitchLab account to work with facilities, rosters and coaching programs.",
     "author": {
         "name": "PitchLab",
@@ -9,5 +10,6 @@
     "homepage": "https://pitchlab.app",
     "repository": "https://github.com/PitchLab-Inc/mcp-marketplace",
     "license": "MIT",
+    "icon": "./assets/logo.png",
     "privacyPolicyUrl": "https://pitchlab.app/privacy"
 }
