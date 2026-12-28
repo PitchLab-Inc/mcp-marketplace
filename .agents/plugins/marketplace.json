@@ -1,0 +1,20 @@
+{
+    "name": "pitchlab",
+    "interface": {
+        "displayName": "PitchLab"
+    },
+    "plugins": [
+        {
+            "name": "pitchlab",
+            "source": {
+                "source": "local",
+                "path": "./plugins/pitchlab"
+            },
+            "policy": {
+                "installation": "AVAILABLE",
+                "authentication": "ON_INSTALL"
+            },
+            "category": "Productivity"
+        }
+    ]
+}

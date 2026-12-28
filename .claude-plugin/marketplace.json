@@ -1,0 +1,15 @@
+{
+    "name": "pitchlab",
+    "description": "The official PitchLab plugin for Claude and Codex.",
+    "owner": {
+        "name": "PitchLab",
+        "url": "https://pitchlab.app"
+    },
+    "plugins": [
+        {
+            "name": "pitchlab",
+            "source": "./plugins/pitchlab",
+            "description": "Connect your PitchLab account to work with facilities, rosters and coaching programs."
+        }
+    ]
+}

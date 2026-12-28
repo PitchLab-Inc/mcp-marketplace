@@ -1,0 +1,8 @@
+{
+    "mcpServers": {
+        "pitchlab": {
+            "type": "http",
+            "url": "https://mcp.pitchlab.app/mcp"
+        }
+    }
+}

@@ -1,0 +1,13 @@
+{
+    "name": "pitchlab",
+    "version": "0.3.0",
+    "description": "Connect your PitchLab account to work with facilities, rosters and coaching programs.",
+    "author": {
+        "name": "PitchLab",
+        "url": "https://pitchlab.app"
+    },
+    "homepage": "https://pitchlab.app",
+    "repository": "https://github.com/PitchLab-Inc/pitchlab-plugin",
+    "license": "MIT",
+    "privacyPolicyUrl": "https://pitchlab.app/privacy"
+}

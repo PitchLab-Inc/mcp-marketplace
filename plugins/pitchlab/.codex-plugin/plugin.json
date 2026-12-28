@@ -1,0 +1,33 @@
+{
+    "name": "pitchlab",
+    "version": "0.3.0",
+    "description": "Connect your PitchLab account to work with facilities, rosters and coaching programs.",
+    "author": {
+        "name": "PitchLab",
+        "url": "https://pitchlab.app"
+    },
+    "homepage": "https://pitchlab.app",
+    "interface": {
+        "displayName": "PitchLab",
+        "shortDescription": "Manage PitchLab coaching programs.",
+        "longDescription": "Connect your PitchLab account to discover facilities and rosters, review and manage coaching program templates, and assign programs to players. Tool access follows your existing PitchLab permissions and usage limits. A PitchLab account is required.",
+        "developerName": "PitchLab",
+        "category": "Productivity",
+        "capabilities": [
+            "Read",
+            "Write"
+        ],
+        "websiteURL": "https://pitchlab.app",
+        "privacyPolicyURL": "https://pitchlab.app/privacy",
+        "termsOfServiceURL": "https://pitchlab.app/terms",
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png",
+        "logoDark": "./assets/logo.png",
+        "defaultPrompt": [
+            "Check my PitchLab connection and greet me.",
+            "Show the PitchLab facilities I can access.",
+            "Help me review my PitchLab coaching program templates."
+        ]
+    },
+    "mcpServers": "./.mcp.json"
+}
