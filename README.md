@@ -19,7 +19,7 @@ and your data stays behind your PitchLab sign-in.
 2. Select **Add**, then **Add marketplace**, and enter:
 
     ```text
-    PitchLab-Inc/pitchlab-plugin
+    PitchLab-Inc/mcp-marketplace
     ```
 
 3. Select the **PitchLab** plugin and add it.
@@ -47,7 +47,7 @@ This works in the ChatGPT desktop app, on the **Codex** side.
 3. In **Source**, enter the line below. Leave the other fields empty.
 
     ```text
-    PitchLab-Inc/pitchlab-plugin
+    PitchLab-Inc/mcp-marketplace
     ```
 
 4. Select **Add marketplace**, then install the **PitchLab** plugin.
@@ -88,7 +88,7 @@ app, to see them.
 Claude Code, from a terminal:
 
 ```sh
-claude plugin marketplace add PitchLab-Inc/pitchlab-plugin
+claude plugin marketplace add PitchLab-Inc/mcp-marketplace
 claude plugin install pitchlab@pitchlab
 ```
 
@@ -99,7 +99,7 @@ account, and Claude Code picks it up from there.
 Codex, from a terminal:
 
 ```sh
-codex plugin marketplace add PitchLab-Inc/pitchlab-plugin
+codex plugin marketplace add PitchLab-Inc/mcp-marketplace
 codex plugin add pitchlab@pitchlab
 ```
 
